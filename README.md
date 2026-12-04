@@ -1,183 +1,108 @@
-# 👋 Hey there, I'm Alberto Santamera!
+<div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=800&lines=Full-Stack+Developer+%F0%9F%9A%80;Building+Scalable+Web+Applications;React+%7C+Next.js+%7C+Node.js;Turning+Ideas+Into+Reality+%E2%9C%A8" alt="Typing SVG" />
+# Alberto Santamera
+
+### Full-Stack Software Engineer | Scalable Web Applications | Backend Architecture
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&pause=1200&color=36BCF7&center=true&vCenter=true&width=700&lines=Building+reliable+software;React+%7C+Next.js+%7C+TypeScript;Node.js+%7C+NestJS+%7C+PostgreSQL;Architecture+%7C+Testing+%7C+Performance" alt="Engineering focus areas" />
+
+[![Full Stack](https://img.shields.io/badge/Full%20Stack-Engineering-2563EB?style=flat-square)](#technical-toolkit)
+[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)](#technical-toolkit)
+[![Backend](https://img.shields.io/badge/Backend-Architecture-0D9488?style=flat-square)](#engineering-focus)
+
+</div>
+
+## About me
+
+I'm Alberto Santamera, a full-stack developer focused on building maintainable, scalable web applications. I work across the application stack, from responsive interfaces and API design to data persistence, testing, and deployment.
+
+I enjoy breaking down complex technical problems, evaluating design trade-offs, and turning requirements into software that is reliable, understandable, and useful. My engineering interests include backend architecture, performance optimization, developer tooling, and the intersection of software engineering and AI.
+
+## Engineering focus
+
+- **Full-stack engineering:** responsive interfaces, typed application code, reusable components, and end-to-end application design.
+- **Backend architecture:** modular services, REST APIs, authentication, authorization, and separation of concerns.
+- **Data systems:** relational and document databases, schema design, caching, and data-access layers.
+- **Software quality:** debugging, code review, automated testing, maintainability, and reproducible development workflows.
+- **Delivery:** containerization, continuous integration, cloud deployment, and version control.
+- **Performance and security:** efficient data access, application profiling, input validation, and secure design practices.
+
+## Technical toolkit
+
+| Area | Technologies |
+| --- | --- |
+| Languages | JavaScript, TypeScript, HTML, CSS |
+| Frontend | React, Next.js, Tailwind CSS |
+| Backend | Node.js, Express, NestJS |
+| Data | PostgreSQL, MongoDB, Redis, Prisma |
+| Delivery and tooling | Git, GitHub, Docker, Linux, GitHub Actions, AWS, Vercel |
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Full--Stack%20Developer-Experienced-blueviolet?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/JavaScript-%F0%9F%92%9B-yellow?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Open%20Source-Lover-brightgreen?style=for-the-badge" />
+  <img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,html,css,tailwind,nodejs,express,nestjs,postgres,mongodb,redis,prisma,git,github,docker,linux,githubactions,aws,vercel&perline=7" alt="Technology stack" />
 </p>
+
+## Software engineering and AI interests
+
+I'm interested in applying software engineering principles to AI-assisted development and model evaluation, particularly in areas where correctness and reproducibility matter.
+
+- Designing realistic software development and debugging tasks.
+- Evaluating code for correctness, maintainability, security, and edge cases.
+- Developing reproducible test cases and reference implementations.
+- Exploring AI-generated code validation and systematic failure analysis.
+- Investigating how developer tools and AI systems can improve engineering workflows.
+
+<!-- These are interests, not claims of completed AI research or professional ML experience. Add verified AI projects, publications, or experience here when available. -->
+
+## Selected projects
+
+<!-- Replace the example project categories below with actual repositories. Add only verified features and results. Uncomment and complete the links before publishing. -->
+
+| Project category | Technical focus | Suggested stack |
+| --- | --- | --- |
+| Full-stack web application | Application architecture, authentication, persistence, responsive UI | Next.js, TypeScript, PostgreSQL |
+| Backend API | Modular services, API contracts, authorization, database integration | NestJS, Node.js, Prisma |
+| Frontend application | Component design, accessibility, responsive layouts, performance | React, TypeScript, Tailwind CSS |
+
+<!--
+### Actual Project Name
+- Problem: Describe the real problem the project solves.
+- Contribution: Explain what you personally designed or implemented.
+- Architecture: Describe the important technical decisions and trade-offs.
+- Validation: Explain tests, benchmarks, or verified results.
+- Repository: https://github.com/YOUR_GITHUB_USERNAME/YOUR_REPOSITORY
+-->
+
+## Engineering principles
+
+- Prefer simple, explicit designs over unnecessary complexity.
+- Define interfaces and expected behavior before implementation.
+- Test edge cases and failure modes, not just the happy path.
+- Make performance decisions based on evidence rather than assumptions.
+- Treat documentation, security, and maintainability as part of development.
+
+## GitHub activity
+
+<!-- Replace YOUR_GITHUB_USERNAME in every URL below. Remove this section if the cards fail or do not accurately represent your work. Third-party cards may be rate-limited or unavailable. -->
+
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true" alt="Repository language statistics" />
+
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&theme=tokyo-night&hide_border=true" alt="GitHub contribution activity" />
+</div>
+
+## Let's connect
+
+I'm open to discussing full-stack development, backend engineering, software architecture, and software engineering evaluation projects.
+
+<!-- Replace the placeholders with your actual profile links and professional email address. -->
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/YOUR_GITHUB_USERNAME)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL@example.com)
 
 ---
 
-## 🚀 About Me
-
-I'm **Alberto Santamera**, an experienced Full-Stack Developer passionate about building modern, scalable, and high-performance web applications.
-
-💻 I enjoy transforming complex problems into elegant software solutions.
-
-🌱 Always exploring new technologies and improving my development skills.
-
-⚡ Focused on clean code, software architecture, performance, and great user experiences.
-
-🎯 My goal is to build impactful products that solve real-world problems.
-
-- 🔭 Working with modern Full-Stack technologies.
-- 💡 Interested in scalable architectures and backend engineering.
-- 🤝 Open to collaboration and interesting projects.
-- 🚀 Always learning, building, and growing.
-
----
-
-## 🛠️ Tech Stack & Tools
-
-### 💻 Frontend Development
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind" />
-</p>
-
-### ⚙️ Backend Development
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,nestjs" />
-</p>
-
-### 🗄️ Databases & ORM
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,prisma" />
-</p>
-
-### 🔧 Development Tools & DevOps
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,docker,linux,githubactions,aws,vercel" />
-</p>
-
-### 🧠 Core Concepts
-
-- Data Structures & Algorithms
-- Object-Oriented Programming
-- RESTful API Design
-- Authentication & Authorization
-- Software Architecture
-- Web Security
-- Testing & Debugging
-- CI/CD & Deployment
-
----
-
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub Stats" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</p>
-
----
-
-## 🏆 Featured Projects
-
-Here are some projects I'm particularly proud of.
-
-<!-- Replace these placeholders with your actual repositories -->
-
-### 🚀 Project One
-**Full-Stack Web Application**
-
-A modern web application built with React, Next.js, Node.js, and PostgreSQL.
-
-- ⚡ Modern and responsive interface.
-- 🔐 Secure authentication.
-- 🗄️ Efficient database architecture.
-
-[🔗 View Repository](https://github.com/YOUR_GITHUB_USERNAME)
-
-### 💡 Project Two
-**Backend API & System Architecture**
-
-A scalable backend application built with Node.js, NestJS, and PostgreSQL.
-
-- 🧩 Modular architecture.
-- 🔒 Authentication and authorization.
-- 📡 REST API integration.
-
-[🔗 View Repository](https://github.com/YOUR_GITHUB_USERNAME)
-
-### 🎨 Project Three
-**Modern Frontend Application**
-
-An interactive and responsive web experience built with React, TypeScript, and Tailwind CSS.
-
-- 📱 Responsive design.
-- ⚡ Optimized performance.
-- ✨ Clean user experience.
-
-[🔗 View Repository](https://github.com/YOUR_GITHUB_USERNAME)
-
----
-
-## 📈 Contribution Graph
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Graph" />
-</p>
-
----
-
-## ⌨️ Coding Activity
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/wakatime?username=YOUR_WAKATIME_USERNAME&theme=tokyonight&hide_border=true&layout=compact" alt="WakaTime Coding Activity" />
-</p>
-
-> 💡 Coding activity requires a WakaTime account and configured GitHub profile integration.
-
----
-
-## 🌐 Let's Connect!
-
-I'm always interested in meeting developers, exchanging ideas, and collaborating on exciting projects.
-
-<p align="left">
-  <a href="https://github.com/YOUR_GITHUB_USERNAME">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:YOUR_EMAIL@example.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-</p>
-
----
-
-## 🎮 A Little Bit of Fun
-
-<p align="center">
-  <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="400" alt="Developer coding animation" />
-</p>
-
-<p align="center">
-  <b>"First, solve the problem. Then, write the code." 💻</b>
-</p>
-
----
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=Profile%20Views&color=blueviolet&style=for-the-badge" alt="Profile views" />
-</p>
-
-<p align="center">
-  ⭐ If you like my work, consider following me and checking out my repositories!
-</p>
-
-<p align="center">
-  <b>Made with ❤️ and lots of ☕ by Alberto Santamera</b>
-</p>
+<div align="center">
+  <sub>Build thoughtfully. Test thoroughly. Keep learning.</sub>
+</div>
